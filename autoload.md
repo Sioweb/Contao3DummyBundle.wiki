@@ -1,8 +1,8 @@
-#Autoload
+# Autoload
 
 Contao benötigt eine Reihe von Vorgaben, um alle Dateien des neuen Modules zu finden und ggf. um euer Modul erst nach bestimmten Modulen zu laden. 
 
-##Autoload.ini
+## Autoload.ini
 
 Wollt ihr das Modul `News` erweitern, macht es Sinn, euer Modul erst nach `News`zu laden. Dazu dient die Datei `/config/autoload.ini` 
 
@@ -11,11 +11,11 @@ requires[] = "core"
 requires[] = "news"
 ```
 
-##Autoload.php
+## Autoload.php
 
 In autolaod.php definiert ihr welche Namespaces euer Modul nutzt, wo welche Klassen zu finden sind und wo Contao nach euren Templates suchen soll. 
 
-###Namespace
+### Namespace
 
 Namespaces sind in Contao 3.x keine Pflicht. Sie dienen lediglich dazu, die Core-Klassen leichter überschreiben zu können. Es steht aber jedem frei, trotzdem einen Namespace zu definieren, der zu seinen Projekten außerhalb von Contao passt. 
 
@@ -29,7 +29,7 @@ ClassLoader::addNamespaces(array(
 ));
 ```
 
-###Classloader
+### Classloader
 
 Der Contao 3.x Classloader ist nicht sonderlich performant aber leicht zu bedienen. Jede Klasse wird hier als Array-Index mit Namespace angegeben und mit Pfad zur Datei selbst als `value`.
 
@@ -47,7 +47,7 @@ ClassLoader::addClasses(array(
 
 ```
 
-###Templates
+### Templates
 
 Alle Templates die in eurem Modul verwendet werden, müssen entsprechend dem folgendem Beispiel registriert werden. Es ist empfehlenswert, die Templates in Unterverzeichnissen zu sortieren.
 
